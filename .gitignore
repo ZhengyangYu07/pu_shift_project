@@ -1,0 +1,37 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local datasets and generated artifacts
+data/
+outputs*/
+figures/
+*.pt
+*.pth
+*.ckpt
+
+# Generated reports/plots
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.docx
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.csv
